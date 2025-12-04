@@ -1,0 +1,21 @@
+{
+  "name": "Hierarchy Tree",
+  "version": "1.0.0",
+  "size": {
+    "width": 3,
+    "height": 3
+  },
+  "mapping": [
+    {
+      "dataSetId": "9d35de36-4104-46a1-a84d-7f7eadf30d32",
+      "alias": "foodData",
+      "fields": [],
+      "dql": null
+   }
+  ],
+  "collections": [],
+  "workflowMapping": [],
+  "packagesMapping": [],
+  "id": "8d68e50e-ecf3-4dc0-8af3-03818b0bd64d",
+  "proxyId": "38149ddf-b32e-4d97-9bc0-f20f4372eee4"
+}
